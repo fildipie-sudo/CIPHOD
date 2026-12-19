@@ -1,1 +1,27 @@
-{}
+{
+  "causal-identification": {
+    "last_sync": "2026-12-19T17:07:00Z",
+    "registered_at": "2026-12-19T17:07:00Z",
+    "skill_md_hash": "c03ae4dba97ab56cc06a50b97f27ec29e2785094c8670ac9a118c4d5f6bb069a"
+  },
+  "eu-funds-evaluation": {
+    "last_sync": "2026-12-19T17:07:00Z",
+    "registered_at": "2026-12-19T17:07:00Z",
+    "skill_md_hash": "c24dd9688e6712048dc5d2d6408a35d471af51d8db8d38214ef460b78608f815"
+  },
+  "stata-research-workflow": {
+    "last_sync": "2026-12-19T17:07:00Z",
+    "registered_at": "2026-12-19T17:07:00Z",
+    "skill_md_hash": "b0f809c610bfb12b3eaa12c5cafb64ddfb88c4d28872c58b29ee292a79adad0c"
+  },
+  "time-series-macro": {
+    "last_sync": "2026-12-19T17:07:00Z",
+    "registered_at": "2026-12-19T17:07:00Z",
+    "skill_md_hash": "79e44a4a13c480902dc4f9f766286a7d987c052209158c2f21bd3e69d0afb6f2"
+  },
+  "var-risk-models": {
+    "last_sync": "2026-12-19T17:07:00Z",
+    "registered_at": "2026-12-19T17:07:00Z",
+    "skill_md_hash": "3dd2138e76dc86428b79e9503a1e0d02c20f99d7ffe1337ff800b6eb1b3773a6"
+  }
+}
